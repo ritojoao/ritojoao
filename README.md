@@ -26,7 +26,7 @@ Staff Database Reliability Engineer who builds platforms. I keep databases fast,
 
 #### Open source
 
-<img src="https://img.shields.io/badge/upstream%20PRs-95-1F6FEB?style=flat-square" alt="95 upstream PRs"> <img src="https://img.shields.io/badge/merged-20-2EA44F?style=flat-square" alt="20 merged"> <img src="https://img.shields.io/badge/projects-56-8250DF?style=flat-square" alt="56 projects"> <img src="https://img.shields.io/badge/thanked%20by%20maintainers-7-E5A00D?style=flat-square" alt="thanked by maintainers 7">
+<img src="https://img.shields.io/badge/upstream%20PRs-115-1F6FEB?style=flat-square" alt="115 upstream PRs"> <img src="https://img.shields.io/badge/merged-30-2EA44F?style=flat-square" alt="30 merged"> <img src="https://img.shields.io/badge/projects-58-8250DF?style=flat-square" alt="58 projects"> <img src="https://img.shields.io/badge/PostgreSQL%20commitfest-3%20patches-336791?style=flat-square" alt="3 patches in the PostgreSQL commitfest">
 
 Contributing upstream to the tools I run in production:
 [pg_partman](https://github.com/pgpartman/pg_partman) ·
@@ -55,10 +55,23 @@ Contributing upstream to the tools I run in production:
 | <img src="https://img.shields.io/badge/community.postgresql-database-1F6FEB?style=flat-square" alt="community.postgresql"><br>[ansible-collections/community.postgresql](https://github.com/ansible-collections/community.postgresql) | [fix(postgresql_alter_system): compare with the pending value when a restart is required](https://github.com/ansible-collections/community.postgresql/pull/977) | [@hunleyd](https://github.com/hunleyd) | |
 | <img src="https://img.shields.io/badge/Postgres%20Operator-database-1F6FEB?style=flat-square" alt="Postgres Operator"><br>[zalando/postgres-operator](https://github.com/zalando/postgres-operator) | [Fix logging and flag statements in the command line docs](https://github.com/zalando/postgres-operator/pull/3232) | [@FxKu](https://github.com/FxKu) | |
 | <img src="https://img.shields.io/badge/Amazon%20DocumentDB%20tools-database-1F6FEB?style=flat-square" alt="Amazon DocumentDB tools"><br>[awslabs/amazon-documentdb-tools](https://github.com/awslabs/amazon-documentdb-tools) | [metrics-collector v2.5.2: report the observed data window, not only the requested period (#209)](https://github.com/awslabs/amazon-documentdb-tools/pull/232) | [@tmcallaghan](https://github.com/tmcallaghan) | |
+| <img src="https://img.shields.io/badge/ProxySQL-database-1F6FEB?style=flat-square" alt="ProxySQL"><br>[sysown/proxysql](https://github.com/sysown/proxysql) | [fix(pgsql): accept application_name in startup options without locking the hostgroup](https://github.com/sysown/proxysql/pull/6608) | [@renecannao](https://github.com/renecannao) | |
+| <img src="https://img.shields.io/badge/pg__partman-database-1F6FEB?style=flat-square" alt="pg_partman"><br>[pgpartman/pg_partman](https://github.com/pgpartman/pg_partman) | [Add test for monthly boundary with non-UTC timezone (#868)](https://github.com/pgpartman/pg_partman/pull/889) | [@keithf4](https://github.com/keithf4) | |
+| <img src="https://img.shields.io/badge/pg__timetable-database-1F6FEB?style=flat-square" alt="pg_timetable"><br>[cybertec-postgresql/pg_timetable](https://github.com/cybertec-postgresql/pg_timetable) | [[*] reject unknown `BUILTIN` commands for tasks, fixes #868](https://github.com/cybertec-postgresql/pg_timetable/pull/876) | [@pashagolub](https://github.com/pashagolub) | |
+| <img src="https://img.shields.io/badge/python--mysql--replication-database-1F6FEB?style=flat-square" alt="python-mysql-replication"><br>[julien-duponchelle/python-mysql-replication](https://github.com/julien-duponchelle/python-mysql-replication) | [Resume from the last committed GTID when the stream reconnects with auto_position](https://github.com/julien-duponchelle/python-mysql-replication/pull/652) | [@dongwook-chan](https://github.com/dongwook-chan) | |
+| <img src="https://img.shields.io/badge/go--mysql-database-1F6FEB?style=flat-square" alt="go-mysql"><br>[go-mysql-org/go-mysql](https://github.com/go-mysql-org/go-mysql) | [replication: fix sign of legacy MYSQL_TYPE_TIME values](https://github.com/go-mysql-org/go-mysql/pull/1239) | [@lance6716](https://github.com/lance6716) | |
+| <img src="https://img.shields.io/badge/mydumper-database-1F6FEB?style=flat-square" alt="mydumper"><br>[mydumper/mydumper](https://github.com/mydumper/mydumper) | [Fix #2366: concurrent --exec workers could abort with "pid not found"](https://github.com/mydumper/mydumper/pull/2401) | [@davidducos](https://github.com/davidducos) | |
+| <img src="https://img.shields.io/badge/mydumper-database-1F6FEB?style=flat-square" alt="mydumper"><br>[mydumper/mydumper](https://github.com/mydumper/mydumper) | [Remove ENCRYPTION='N' from CREATE TABLE when restoring into MariaDB](https://github.com/mydumper/mydumper/pull/2399) | [@davidducos](https://github.com/davidducos) | |
+| <img src="https://img.shields.io/badge/mydumper-database-1F6FEB?style=flat-square" alt="mydumper"><br>[mydumper/mydumper](https://github.com/mydumper/mydumper) | [Fix --hex-blob encoding non-binary TEXT columns](https://github.com/mydumper/mydumper/pull/2398) | [@davidducos](https://github.com/davidducos) | |
+| <img src="https://img.shields.io/badge/pev2-database-1F6FEB?style=flat-square" alt="pev2"><br>[dalibo/pev2](https://github.com/dalibo/pev2) | [feat(ui): hint when execution time exceeds the root node time](https://github.com/dalibo/pev2/pull/978) | [@pgiraud](https://github.com/pgiraud) | |
+| <img src="https://img.shields.io/badge/pgbadger-database-1F6FEB?style=flat-square" alt="pgbadger"><br>[darold/pgbadger](https://github.com/darold/pgbadger) | [Add permalink anchors to query and error entries in HTML report](https://github.com/darold/pgbadger/pull/891) | [@darold](https://github.com/darold) | |
+| <img src="https://img.shields.io/badge/Postgres%20Operator-database-1F6FEB?style=flat-square" alt="Postgres Operator"><br>[zalando/postgres-operator](https://github.com/zalando/postgres-operator) | [Retry deprecation of removed team members on the next sync](https://github.com/zalando/postgres-operator/pull/3231) | [@FxKu](https://github.com/FxKu) | |
+| <img src="https://img.shields.io/badge/Patroni-database-1F6FEB?style=flat-square" alt="Patroni"><br>[patroni/patroni](https://github.com/patroni/patroni) | [Document why --generate-config keeps pg_hba in the local config](https://github.com/patroni/patroni/pull/3777) | [@hughcapet](https://github.com/hughcapet) | |
+| <img src="https://img.shields.io/badge/redis--operator-database-1F6FEB?style=flat-square" alt="redis-operator"><br>[OT-CONTAINER-KIT/redis-operator](https://github.com/OT-CONTAINER-KIT/redis-operator) | [fix(sentinel): apply updateStrategy and service annotations to the embedded Sentinel](https://github.com/OT-CONTAINER-KIT/redis-operator/pull/1974) | [@drivebyer](https://github.com/drivebyer) | |
 
 </details>
 
-**In review** · 70 open pull requests in 47 projects · [All my PRs](https://github.com/search?q=author%3Aritojoao+is%3Apr+-user%3Aritojoao&type=pullrequests)
+**In review** · 79 open pull requests in 46 projects · [All my PRs](https://github.com/search?q=author%3Aritojoao+is%3Apr+-user%3Aritojoao&type=pullrequests)
 
 A selection of open pull requests, grouped by area:
 
@@ -72,22 +85,17 @@ A selection of open pull requests, grouped by area:
 - [pg_partman](https://github.com/pgpartman/pg_partman/pull/886): copy exclusion constraints from the template table to child tables
 - [pgroll](https://github.com/xataio/pgroll/pull/1057): fail `migrate` when a migration is already active
 - [pg_cron](https://github.com/citusdata/pg_cron/pull/446): keep failed status when a worker job emits a warning after its error
-- [pgbadger](https://github.com/darold/pgbadger/pull/891): permalink anchors for query and error entries in the HTML report
 
 **MySQL**
 
 - [gh-ost](https://github.com/github/gh-ost/pull/1805): drop ghost table after successful instant DDL
-- [mydumper](https://github.com/mydumper/mydumper/pull/2401): concurrent `--exec` workers could abort with "pid not found"
 - [WAL-G](https://github.com/wal-g/wal-g/pull/2777): skip binlogs covered by the backup on MySQL replay
-- [go-mysql](https://github.com/go-mysql-org/go-mysql/pull/1239): fix sign of legacy `MYSQL_TYPE_TIME` values
-- [python-mysql-replication](https://github.com/julien-duponchelle/python-mysql-replication/pull/652): resume from the last committed GTID on reconnect
 
 **Drivers**
 
 - [psycopg](https://github.com/psycopg/psycopg/pull/1496): read special connection params from the pg_service file
 - [asyncpg](https://github.com/MagicStack/asyncpg/pull/1407): fix COPY OUT losing data when a notice arrives between CopyData messages
 - [node-postgres](https://github.com/brianc/node-postgres/pull/3860): pg-cursor: report an error that arrives after CommandComplete
-- [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql/pull/1850): return ErrMalformPkt for truncated handshake packets
 - [PyMySQL](https://github.com/PyMySQL/PyMySQL/pull/1295): add timeout argument to `Connection.ping()`
 
 **Operators and Kubernetes**
@@ -95,7 +103,6 @@ A selection of open pull requests, grouped by area:
 - [Postgres Operator](https://github.com/zalando/postgres-operator/pull/3236): sync connection pooler deployment when pod affinity changes
 - [Percona XtraDB Cluster Operator](https://github.com/percona/percona-xtradb-cluster-operator/pull/2621): honor `s3.prefix` for PITR binlog collector and restore
 - [mariadb-operator](https://github.com/mariadb-operator/mariadb-operator/pull/2027): set S3 multipart part size to stay within 1000 parts
-- [redis-operator](https://github.com/OT-CONTAINER-KIT/redis-operator/pull/1974): apply updateStrategy and service annotations to the embedded Sentinel
 - [CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg/pull/11895): keep error messages in the JSON output of `status`
 
 **Tools**
@@ -106,7 +113,18 @@ A selection of open pull requests, grouped by area:
 - [awslabs/mcp](https://github.com/awslabs/mcp/pull/5092): resolve RDS MySQL/MariaDB instance by identifier alone
 - [dynamodump](https://github.com/bchew/dynamodump/pull/373): decode nested binary values on restore
 
-I also review patches on the PostgreSQL Commitfest and discuss them on pgsql-hackers. One of my patches is in PostgreSQL itself: [xid_wraparound: Fix XID consumption accounting](https://github.com/postgres/postgres/commit/1b4abc23f) (committed by Fujii Masao, backpatched to 17).
+#### PostgreSQL core
+
+- Co-author, with Yushi Ogiwara, of [xid_wraparound: Fix XID consumption accounting](https://github.com/postgres/postgres/commit/1b4abc23f), committed by Fujii Masao to master and backpatched to 19, 18 and 17.
+- Author of three bug fixes waiting for review in the [PG20-4 commitfest](https://commitfest.postgresql.org/63/):
+  - [7812](https://commitfest.postgresql.org/patch/7812/): consider weight and prefix flag when comparing tsquery operands (BUG #19959)
+  - [7813](https://commitfest.postgresql.org/patch/7813/): reject WAL summary files with too many chunks per relation fork (BUG #19865)
+  - [7814](https://commitfest.postgresql.org/patch/7814/): fix gap in WAL summaries at a timeline switch on a page boundary (BUG #19979)
+- I also review patches in the commitfest and discuss them on pgsql-hackers.
+
+#### My own projects
+
+- [mcp-elasticache-ops](https://github.com/ritojoao/mcp-elasticache-ops): a read-only MCP server for Amazon ElastiCache (Valkey, Redis OSS, Memcached). It lets an AI assistant look at a cluster's health, memory, slow commands and AWS events without being able to change anything. MIT license.
 
 
 ---
@@ -142,7 +160,7 @@ Staff Database Reliability Engineer que constrói plataforma. Mantenho bancos de
 
 #### Open source
 
-<img src="https://img.shields.io/badge/PRs%20upstream-95-1F6FEB?style=flat-square" alt="95 PRs upstream"> <img src="https://img.shields.io/badge/merged-20-2EA44F?style=flat-square" alt="20 merged"> <img src="https://img.shields.io/badge/projetos-56-8250DF?style=flat-square" alt="56 projetos"> <img src="https://img.shields.io/badge/agradecimentos%20de%20mantenedores-7-E5A00D?style=flat-square" alt="7 agradecimentos de mantenedores">
+<img src="https://img.shields.io/badge/PRs%20upstream-115-1F6FEB?style=flat-square" alt="115 PRs upstream"> <img src="https://img.shields.io/badge/merged-30-2EA44F?style=flat-square" alt="30 merged"> <img src="https://img.shields.io/badge/projetos-58-8250DF?style=flat-square" alt="58 projetos"> <img src="https://img.shields.io/badge/commitfest%20PostgreSQL-3%20patches-336791?style=flat-square" alt="3 patches no commitfest do PostgreSQL">
 
 <details open>
 <summary><b>Infraestrutura crítica de banco de dados</b></summary>
@@ -166,10 +184,23 @@ Staff Database Reliability Engineer que constrói plataforma. Mantenho bancos de
 | <img src="https://img.shields.io/badge/community.postgresql-database-1F6FEB?style=flat-square" alt="community.postgresql"><br>[ansible-collections/community.postgresql](https://github.com/ansible-collections/community.postgresql) | [fix(postgresql_alter_system): compare with the pending value when a restart is required](https://github.com/ansible-collections/community.postgresql/pull/977) | [@hunleyd](https://github.com/hunleyd) | |
 | <img src="https://img.shields.io/badge/Postgres%20Operator-database-1F6FEB?style=flat-square" alt="Postgres Operator"><br>[zalando/postgres-operator](https://github.com/zalando/postgres-operator) | [Fix logging and flag statements in the command line docs](https://github.com/zalando/postgres-operator/pull/3232) | [@FxKu](https://github.com/FxKu) | |
 | <img src="https://img.shields.io/badge/Amazon%20DocumentDB%20tools-database-1F6FEB?style=flat-square" alt="Amazon DocumentDB tools"><br>[awslabs/amazon-documentdb-tools](https://github.com/awslabs/amazon-documentdb-tools) | [metrics-collector v2.5.2: report the observed data window, not only the requested period (#209)](https://github.com/awslabs/amazon-documentdb-tools/pull/232) | [@tmcallaghan](https://github.com/tmcallaghan) | |
+| <img src="https://img.shields.io/badge/ProxySQL-database-1F6FEB?style=flat-square" alt="ProxySQL"><br>[sysown/proxysql](https://github.com/sysown/proxysql) | [fix(pgsql): accept application_name in startup options without locking the hostgroup](https://github.com/sysown/proxysql/pull/6608) | [@renecannao](https://github.com/renecannao) | |
+| <img src="https://img.shields.io/badge/pg__partman-database-1F6FEB?style=flat-square" alt="pg_partman"><br>[pgpartman/pg_partman](https://github.com/pgpartman/pg_partman) | [Add test for monthly boundary with non-UTC timezone (#868)](https://github.com/pgpartman/pg_partman/pull/889) | [@keithf4](https://github.com/keithf4) | |
+| <img src="https://img.shields.io/badge/pg__timetable-database-1F6FEB?style=flat-square" alt="pg_timetable"><br>[cybertec-postgresql/pg_timetable](https://github.com/cybertec-postgresql/pg_timetable) | [[*] reject unknown `BUILTIN` commands for tasks, fixes #868](https://github.com/cybertec-postgresql/pg_timetable/pull/876) | [@pashagolub](https://github.com/pashagolub) | |
+| <img src="https://img.shields.io/badge/python--mysql--replication-database-1F6FEB?style=flat-square" alt="python-mysql-replication"><br>[julien-duponchelle/python-mysql-replication](https://github.com/julien-duponchelle/python-mysql-replication) | [Resume from the last committed GTID when the stream reconnects with auto_position](https://github.com/julien-duponchelle/python-mysql-replication/pull/652) | [@dongwook-chan](https://github.com/dongwook-chan) | |
+| <img src="https://img.shields.io/badge/go--mysql-database-1F6FEB?style=flat-square" alt="go-mysql"><br>[go-mysql-org/go-mysql](https://github.com/go-mysql-org/go-mysql) | [replication: fix sign of legacy MYSQL_TYPE_TIME values](https://github.com/go-mysql-org/go-mysql/pull/1239) | [@lance6716](https://github.com/lance6716) | |
+| <img src="https://img.shields.io/badge/mydumper-database-1F6FEB?style=flat-square" alt="mydumper"><br>[mydumper/mydumper](https://github.com/mydumper/mydumper) | [Fix #2366: concurrent --exec workers could abort with "pid not found"](https://github.com/mydumper/mydumper/pull/2401) | [@davidducos](https://github.com/davidducos) | |
+| <img src="https://img.shields.io/badge/mydumper-database-1F6FEB?style=flat-square" alt="mydumper"><br>[mydumper/mydumper](https://github.com/mydumper/mydumper) | [Remove ENCRYPTION='N' from CREATE TABLE when restoring into MariaDB](https://github.com/mydumper/mydumper/pull/2399) | [@davidducos](https://github.com/davidducos) | |
+| <img src="https://img.shields.io/badge/mydumper-database-1F6FEB?style=flat-square" alt="mydumper"><br>[mydumper/mydumper](https://github.com/mydumper/mydumper) | [Fix --hex-blob encoding non-binary TEXT columns](https://github.com/mydumper/mydumper/pull/2398) | [@davidducos](https://github.com/davidducos) | |
+| <img src="https://img.shields.io/badge/pev2-database-1F6FEB?style=flat-square" alt="pev2"><br>[dalibo/pev2](https://github.com/dalibo/pev2) | [feat(ui): hint when execution time exceeds the root node time](https://github.com/dalibo/pev2/pull/978) | [@pgiraud](https://github.com/pgiraud) | |
+| <img src="https://img.shields.io/badge/pgbadger-database-1F6FEB?style=flat-square" alt="pgbadger"><br>[darold/pgbadger](https://github.com/darold/pgbadger) | [Add permalink anchors to query and error entries in HTML report](https://github.com/darold/pgbadger/pull/891) | [@darold](https://github.com/darold) | |
+| <img src="https://img.shields.io/badge/Postgres%20Operator-database-1F6FEB?style=flat-square" alt="Postgres Operator"><br>[zalando/postgres-operator](https://github.com/zalando/postgres-operator) | [Retry deprecation of removed team members on the next sync](https://github.com/zalando/postgres-operator/pull/3231) | [@FxKu](https://github.com/FxKu) | |
+| <img src="https://img.shields.io/badge/Patroni-database-1F6FEB?style=flat-square" alt="Patroni"><br>[patroni/patroni](https://github.com/patroni/patroni) | [Document why --generate-config keeps pg_hba in the local config](https://github.com/patroni/patroni/pull/3777) | [@hughcapet](https://github.com/hughcapet) | |
+| <img src="https://img.shields.io/badge/redis--operator-database-1F6FEB?style=flat-square" alt="redis-operator"><br>[OT-CONTAINER-KIT/redis-operator](https://github.com/OT-CONTAINER-KIT/redis-operator) | [fix(sentinel): apply updateStrategy and service annotations to the embedded Sentinel](https://github.com/OT-CONTAINER-KIT/redis-operator/pull/1974) | [@drivebyer](https://github.com/drivebyer) | |
 
 </details>
 
-**Em revisão** · 70 pull requests abertos em 47 projetos · [Todos os meus PRs](https://github.com/search?q=author%3Aritojoao+is%3Apr+-user%3Aritojoao&type=pullrequests)
+**Em revisão** · 79 pull requests abertos em 46 projetos · [Todos os meus PRs](https://github.com/search?q=author%3Aritojoao+is%3Apr+-user%3Aritojoao&type=pullrequests)
 
 Seleção de pull requests abertos, por área:
 
@@ -183,22 +214,17 @@ Seleção de pull requests abertos, por área:
 - [pg_partman](https://github.com/pgpartman/pg_partman/pull/886): copy exclusion constraints from the template table to child tables
 - [pgroll](https://github.com/xataio/pgroll/pull/1057): fail `migrate` when a migration is already active
 - [pg_cron](https://github.com/citusdata/pg_cron/pull/446): keep failed status when a worker job emits a warning after its error
-- [pgbadger](https://github.com/darold/pgbadger/pull/891): permalink anchors for query and error entries in the HTML report
 
 **MySQL**
 
 - [gh-ost](https://github.com/github/gh-ost/pull/1805): drop ghost table after successful instant DDL
-- [mydumper](https://github.com/mydumper/mydumper/pull/2401): concurrent `--exec` workers could abort with "pid not found"
 - [WAL-G](https://github.com/wal-g/wal-g/pull/2777): skip binlogs covered by the backup on MySQL replay
-- [go-mysql](https://github.com/go-mysql-org/go-mysql/pull/1239): fix sign of legacy `MYSQL_TYPE_TIME` values
-- [python-mysql-replication](https://github.com/julien-duponchelle/python-mysql-replication/pull/652): resume from the last committed GTID on reconnect
 
 **Drivers**
 
 - [psycopg](https://github.com/psycopg/psycopg/pull/1496): read special connection params from the pg_service file
 - [asyncpg](https://github.com/MagicStack/asyncpg/pull/1407): fix COPY OUT losing data when a notice arrives between CopyData messages
 - [node-postgres](https://github.com/brianc/node-postgres/pull/3860): pg-cursor: report an error that arrives after CommandComplete
-- [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql/pull/1850): return ErrMalformPkt for truncated handshake packets
 - [PyMySQL](https://github.com/PyMySQL/PyMySQL/pull/1295): add timeout argument to `Connection.ping()`
 
 **Operadores e Kubernetes**
@@ -206,7 +232,6 @@ Seleção de pull requests abertos, por área:
 - [Postgres Operator](https://github.com/zalando/postgres-operator/pull/3236): sync connection pooler deployment when pod affinity changes
 - [Percona XtraDB Cluster Operator](https://github.com/percona/percona-xtradb-cluster-operator/pull/2621): honor `s3.prefix` for PITR binlog collector and restore
 - [mariadb-operator](https://github.com/mariadb-operator/mariadb-operator/pull/2027): set S3 multipart part size to stay within 1000 parts
-- [redis-operator](https://github.com/OT-CONTAINER-KIT/redis-operator/pull/1974): apply updateStrategy and service annotations to the embedded Sentinel
 - [CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg/pull/11895): keep error messages in the JSON output of `status`
 
 **Ferramentas**
@@ -217,7 +242,18 @@ Seleção de pull requests abertos, por área:
 - [awslabs/mcp](https://github.com/awslabs/mcp/pull/5092): resolve RDS MySQL/MariaDB instance by identifier alone
 - [dynamodump](https://github.com/bchew/dynamodump/pull/373): decode nested binary values on restore
 
-Também reviso patches no Commitfest do PostgreSQL e discuto na pgsql-hackers. Um dos meus patches está no próprio PostgreSQL: [xid_wraparound: Fix XID consumption accounting](https://github.com/postgres/postgres/commit/1b4abc23f) (commit de Fujii Masao, backpatch até a 17).
+#### PostgreSQL core
+
+- Coautor, com Yushi Ogiwara, de [xid_wraparound: Fix XID consumption accounting](https://github.com/postgres/postgres/commit/1b4abc23f), commit de Fujii Masao no master com backpatch para 19, 18 e 17.
+- Autor de três correções de bug aguardando revisão no [commitfest PG20-4](https://commitfest.postgresql.org/63/):
+  - [7812](https://commitfest.postgresql.org/patch/7812/): considera peso e prefixo ao comparar operandos de tsquery (BUG #19959)
+  - [7813](https://commitfest.postgresql.org/patch/7813/): rejeita arquivos de WAL summary com chunks demais por fork de relação (BUG #19865)
+  - [7814](https://commitfest.postgresql.org/patch/7814/): corrige lacuna nos WAL summaries numa troca de timeline em limite de página (BUG #19979)
+- Também reviso patches no commitfest e discuto na pgsql-hackers.
+
+#### Projetos próprios
+
+- [mcp-elasticache-ops](https://github.com/ritojoao/mcp-elasticache-ops): servidor MCP somente leitura para Amazon ElastiCache (Valkey, Redis OSS, Memcached). Deixa um assistente de IA olhar saúde, memória, comandos lentos e eventos da AWS de um cluster sem poder alterar nada. Licença MIT.
 
 
 Sempre topo uma boa conversa sobre banco de dados em produção.
