@@ -26,7 +26,7 @@ Staff Database Reliability Engineer who builds platforms. I keep databases fast,
 
 #### Open source
 
-<img src="https://img.shields.io/badge/upstream%20PRs-119-1F6FEB?style=flat-square" alt="119 upstream PRs"> <img src="https://img.shields.io/badge/merged-41-2EA44F?style=flat-square" alt="41 merged"> <img src="https://img.shields.io/badge/projects-58-8250DF?style=flat-square" alt="58 projects"> <img src="https://img.shields.io/badge/PostgreSQL%20commitfest-11%20patches-336791?style=flat-square" alt="11 patches in the PostgreSQL commitfest">
+<img src="https://img.shields.io/badge/upstream%20PRs-122-1F6FEB?style=flat-square" alt="122 upstream PRs"> <img src="https://img.shields.io/badge/merged-42-2EA44F?style=flat-square" alt="42 merged"> <img src="https://img.shields.io/badge/projects-59-8250DF?style=flat-square" alt="59 projects"> <img src="https://img.shields.io/badge/PostgreSQL%20commitfest-10%20patches-336791?style=flat-square" alt="10 patches in the PostgreSQL commitfest">
 
 Contributing upstream to the tools I run in production:
 [pg_partman](https://github.com/pgpartman/pg_partman) ·
@@ -40,6 +40,7 @@ Contributing upstream to the tools I run in production:
 |---|---|---|---|
 | <img src="https://img.shields.io/badge/mydumper-database-1F6FEB?style=flat-square" alt="mydumper"><br>[mydumper/mydumper](https://github.com/mydumper/mydumper) | [Keep the source schema collation when myloader -B renames the database](https://github.com/mydumper/mydumper/pull/2407) | [@davidducos](https://github.com/davidducos) | |
 | <img src="https://img.shields.io/badge/pev2-database-1F6FEB?style=flat-square" alt="pev2"><br>[dalibo/pev2](https://github.com/dalibo/pev2) | [feat: parse and show the "Single Copy" field of Gather nodes](https://github.com/dalibo/pev2/pull/979) | [@pgiraud](https://github.com/pgiraud) | |
+| <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Fix I/O statistics with NULL counters (follow-up to #96)](https://github.com/call518/MCP-PostgreSQL-Ops/pull/106) | [@call518](https://github.com/call518) | 🙏 [@call518](https://github.com/call518/MCP-PostgreSQL-Ops/pull/106#issuecomment-7604678061) <i>"Thanks for turning this around so quickly."</i> |
 | <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [tests: allow integration tests against existing servers without Docker](https://github.com/call518/MCP-PostgreSQL-Ops/pull/100) | [@call518](https://github.com/call518) | |
 | <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [docs: document PGSSLMODE and PGSSLROOTCERT for TLS connections](https://github.com/call518/MCP-PostgreSQL-Ops/pull/99) | [@call518](https://github.com/call518) | |
 | <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Set package description and keep pre-commit out of runtime dependencies](https://github.com/call518/MCP-PostgreSQL-Ops/pull/98) | [@call518](https://github.com/call518) | |
@@ -48,7 +49,7 @@ Contributing upstream to the tools I run in production:
 | <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Show pg_stat_statements millisecond columns as milliseconds](https://github.com/call518/MCP-PostgreSQL-Ops/pull/95) | [@call518](https://github.com/call518) | |
 | <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Fix per-backend WAL query on PostgreSQL 18](https://github.com/call518/MCP-PostgreSQL-Ops/pull/94) | [@call518](https://github.com/call518) | |
 | <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Make get_wal_status work on a standby](https://github.com/call518/MCP-PostgreSQL-Ops/pull/93) | [@call518](https://github.com/call518) | |
-| <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Quote schema and table names passed to size functions and regclass](https://github.com/call518/MCP-PostgreSQL-Ops/pull/92) | [@call518](https://github.com/call518) | |
+| <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Quote schema and table names passed to size functions and regclass](https://github.com/call518/MCP-PostgreSQL-Ops/pull/92) | [@call518](https://github.com/call518) | 🙏 [@call518](https://github.com/call518/MCP-PostgreSQL-Ops/pull/92#issuecomment-7541525783) <i>"Spotting those takes real PostgreSQL operations experience, and your reproductions made every one of them quick to verify."</i> |
 | <img src="https://img.shields.io/badge/agenda-database-1F6FEB?style=flat-square" alt="agenda"><br>[agenda/agenda](https://github.com/agenda/agenda) | [fix(agenda): release prefetched jobs when drain() finishes](https://github.com/agenda/agenda/pull/1819) | [@simllll](https://github.com/simllll) | 🙏 [@simllll](https://github.com/agenda/agenda/pull/1819#issuecomment-6850586896) <i>"Thanks for the fix."</i> |
 | <img src="https://img.shields.io/badge/pg__repack-database-1F6FEB?style=flat-square" alt="pg_repack"><br>[reorg/pg_repack](https://github.com/reorg/pg_repack) | [Use format() and pg_catalog-qualified catalog tables in pg_repack.sql.in](https://github.com/reorg/pg_repack/pull/493) | [@za-arthur](https://github.com/za-arthur) |  |
 | <img src="https://img.shields.io/badge/pgAdmin%204-database-1F6FEB?style=flat-square" alt="pgAdmin 4"><br>[pgadmin-org/pgadmin4](https://github.com/pgadmin-org/pgadmin4) | [docs: split Dashboard out of Tabbed Browser into its own page](https://github.com/pgadmin-org/pgadmin4/pull/10769) | [@dpage](https://github.com/dpage) |  |
@@ -82,7 +83,7 @@ Contributing upstream to the tools I run in production:
 
 </details>
 
-**In review** · 72 open pull requests in 44 projects · [All my PRs](https://github.com/search?q=author%3Aritojoao+is%3Apr+-user%3Aritojoao&type=pullrequests)
+**In review** · 73 open pull requests in 44 projects · [All my PRs](https://github.com/search?q=author%3Aritojoao+is%3Apr+-user%3Aritojoao&type=pullrequests)
 
 A selection of open pull requests, grouped by area:
 
@@ -96,11 +97,16 @@ A selection of open pull requests, grouped by area:
 - [pg_partman](https://github.com/pgpartman/pg_partman/pull/886): copy exclusion constraints from the template table to child tables
 - [pgroll](https://github.com/xataio/pgroll/pull/1057): fail `migrate` when a migration is already active
 - [pg_cron](https://github.com/citusdata/pg_cron/pull/446): keep failed status when a worker job emits a warning after its error
+- [pgBouncer](https://github.com/pgbouncer/pgbouncer/pull/1734): show `unix_socket_mode` in octal in `SHOW CONFIG`
+- [pg_partman](https://github.com/pgpartman/pg_partman/pull/894): check for SIGTERM before the master BGW sleeps for its interval
+- [libpg_query](https://github.com/pganalyze/libpg_query/pull/424): deparser: fix crash on empty enum labels in `ALTER TYPE ... ADD/RENAME VALUE`
+- [pg_auto_failover](https://github.com/hapostgres/pg_auto_failover/pull/1202): fix PGconn leak in `pgsql_retry_open_connection`
 
 **MySQL**
 
 - [gh-ost](https://github.com/github/gh-ost/pull/1805): drop ghost table after successful instant DDL
 - [WAL-G](https://github.com/wal-g/wal-g/pull/2777): skip binlogs covered by the backup on MySQL replay
+- [ProxySQL](https://github.com/sysown/proxysql/pull/6781): round up `free_connections_pct` and keep at least one free connection
 
 **Drivers**
 
@@ -108,11 +114,13 @@ A selection of open pull requests, grouped by area:
 - [asyncpg](https://github.com/MagicStack/asyncpg/pull/1407): fix COPY OUT losing data when a notice arrives between CopyData messages
 - [node-postgres](https://github.com/brianc/node-postgres/pull/3860): pg-cursor: report an error that arrives after CommandComplete
 - [PyMySQL](https://github.com/PyMySQL/PyMySQL/pull/1295): add timeout argument to `Connection.ping()`
+- [aiomysql](https://github.com/aio-libs/aiomysql/pull/1102): add `binary_prefix` option to control the `_binary` prefix on bytes parameters
 
 **Operators and Kubernetes**
 
 - [Postgres Operator](https://github.com/zalando/postgres-operator/pull/3236): sync connection pooler deployment when pod affinity changes
 - [Percona XtraDB Cluster Operator](https://github.com/percona/percona-xtradb-cluster-operator/pull/2621): honor `s3.prefix` for PITR binlog collector and restore
+- [Percona XtraDB Cluster Operator](https://github.com/percona/percona-xtradb-cluster-operator/pull/2680): keep user-defined handler in PXC and HAProxy probes
 - [mariadb-operator](https://github.com/mariadb-operator/mariadb-operator/pull/2027): set S3 multipart part size to stay within 1000 parts
 - [CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg/pull/11895): keep error messages in the JSON output of `status`
 
@@ -122,14 +130,16 @@ A selection of open pull requests, grouped by area:
 - [pgcopydb](https://github.com/dimitri/pgcopydb/pull/1082): fix `stream sentinel get --json` reporting startpos as endpos
 - [awslabs/mcp](https://github.com/awslabs/mcp/pull/5092): resolve RDS MySQL/MariaDB instance by identifier alone
 - [dynamodump](https://github.com/bchew/dynamodump/pull/373): decode nested binary values on restore
+- [Liquibase](https://github.com/liquibase/liquibase/pull/8087): PostgreSQL: keep IDENTITY generation mode (ALWAYS / BY DEFAULT) in snapshot
+- [pgcli](https://github.com/dbcli/pgcli/pull/1663): pass pg_service.conf SSL options to the connection
 
 #### PostgreSQL core
 
 - Co-author, with Yushi Ogiwara, of [xid_wraparound: Fix XID consumption accounting](https://github.com/postgres/postgres/commit/1b4abc23f), committed by Fujii Masao to master and backpatched to 19, 18 and 17.
-- Author of eleven bug fixes waiting for review in the [PG20-4 commitfest](https://commitfest.postgresql.org/63/):
+- Author of ten bug fixes in the [PG20-4 commitfest](https://commitfest.postgresql.org/63/):
   - [7812](https://commitfest.postgresql.org/patch/7812/): consider weight and prefix flag when comparing tsquery operands (BUG #19959)
   - [7813](https://commitfest.postgresql.org/patch/7813/): reject WAL summary files with too many chunks per relation fork (BUG #19865)
-  - [7814](https://commitfest.postgresql.org/patch/7814/): fix gap in WAL summaries at a timeline switch on a page boundary (BUG #19979)
+  - [7814](https://commitfest.postgresql.org/patch/7814/): fix gap in WAL summaries at a timeline switch on a page boundary (BUG #19979), ready for committer
   - [7815](https://commitfest.postgresql.org/patch/7815/): keep SET CONSTRAINTS rollback state across RELEASE SAVEPOINT (BUG #19782)
   - [7816](https://commitfest.postgresql.org/patch/7816/): don't attach a partition index whose deferrability differs from the parent (BUG #19818)
   - [7817](https://commitfest.postgresql.org/patch/7817/): don't treat a DISTINCT/GROUP BY key as unique below an SRF (BUG #19696)
@@ -137,7 +147,6 @@ A selection of open pull requests, grouped by area:
   - [7820](https://commitfest.postgresql.org/patch/7820/): fix int16 overflow of summed phrase distance when removing tsquery stopwords (BUG #19678)
   - [7825](https://commitfest.postgresql.org/patch/7825/): prevent query cancel from leaving an ON COMMIT DELETE ROWS temp table unreadable
   - [7829](https://commitfest.postgresql.org/patch/7829/): pg_dump: do not re-attach a partition that is pending detach
-  - [7831](https://commitfest.postgresql.org/patch/7831/): fix DROP OWNED failing on a default ACL owned by an earlier role
 - I also review patches in the commitfest and discuss them on pgsql-hackers.
 
 #### My own projects
@@ -180,7 +189,7 @@ Staff Database Reliability Engineer que constrói plataforma. Mantenho bancos de
 
 #### Open source
 
-<img src="https://img.shields.io/badge/PRs%20upstream-119-1F6FEB?style=flat-square" alt="119 PRs upstream"> <img src="https://img.shields.io/badge/merged-41-2EA44F?style=flat-square" alt="41 merged"> <img src="https://img.shields.io/badge/projetos-58-8250DF?style=flat-square" alt="58 projetos"> <img src="https://img.shields.io/badge/commitfest%20PostgreSQL-11%20patches-336791?style=flat-square" alt="11 patches no commitfest do PostgreSQL">
+<img src="https://img.shields.io/badge/PRs%20upstream-122-1F6FEB?style=flat-square" alt="122 PRs upstream"> <img src="https://img.shields.io/badge/merged-42-2EA44F?style=flat-square" alt="42 merged"> <img src="https://img.shields.io/badge/projetos-59-8250DF?style=flat-square" alt="59 projetos"> <img src="https://img.shields.io/badge/commitfest%20PostgreSQL-10%20patches-336791?style=flat-square" alt="10 patches no commitfest do PostgreSQL">
 
 <details open>
 <summary><b>Infraestrutura crítica de banco de dados</b></summary>
@@ -189,6 +198,7 @@ Staff Database Reliability Engineer que constrói plataforma. Mantenho bancos de
 |---|---|---|---|
 | <img src="https://img.shields.io/badge/mydumper-database-1F6FEB?style=flat-square" alt="mydumper"><br>[mydumper/mydumper](https://github.com/mydumper/mydumper) | [Keep the source schema collation when myloader -B renames the database](https://github.com/mydumper/mydumper/pull/2407) | [@davidducos](https://github.com/davidducos) | |
 | <img src="https://img.shields.io/badge/pev2-database-1F6FEB?style=flat-square" alt="pev2"><br>[dalibo/pev2](https://github.com/dalibo/pev2) | [feat: parse and show the "Single Copy" field of Gather nodes](https://github.com/dalibo/pev2/pull/979) | [@pgiraud](https://github.com/pgiraud) | |
+| <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Fix I/O statistics with NULL counters (follow-up to #96)](https://github.com/call518/MCP-PostgreSQL-Ops/pull/106) | [@call518](https://github.com/call518) | 🙏 [@call518](https://github.com/call518/MCP-PostgreSQL-Ops/pull/106#issuecomment-7604678061) <i>"Thanks for turning this around so quickly."</i> |
 | <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [tests: allow integration tests against existing servers without Docker](https://github.com/call518/MCP-PostgreSQL-Ops/pull/100) | [@call518](https://github.com/call518) | |
 | <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [docs: document PGSSLMODE and PGSSLROOTCERT for TLS connections](https://github.com/call518/MCP-PostgreSQL-Ops/pull/99) | [@call518](https://github.com/call518) | |
 | <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Set package description and keep pre-commit out of runtime dependencies](https://github.com/call518/MCP-PostgreSQL-Ops/pull/98) | [@call518](https://github.com/call518) | |
@@ -197,7 +207,7 @@ Staff Database Reliability Engineer que constrói plataforma. Mantenho bancos de
 | <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Show pg_stat_statements millisecond columns as milliseconds](https://github.com/call518/MCP-PostgreSQL-Ops/pull/95) | [@call518](https://github.com/call518) | |
 | <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Fix per-backend WAL query on PostgreSQL 18](https://github.com/call518/MCP-PostgreSQL-Ops/pull/94) | [@call518](https://github.com/call518) | |
 | <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Make get_wal_status work on a standby](https://github.com/call518/MCP-PostgreSQL-Ops/pull/93) | [@call518](https://github.com/call518) | |
-| <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Quote schema and table names passed to size functions and regclass](https://github.com/call518/MCP-PostgreSQL-Ops/pull/92) | [@call518](https://github.com/call518) | |
+| <img src="https://img.shields.io/badge/MCP--PostgreSQL--Ops-database-1F6FEB?style=flat-square" alt="MCP-PostgreSQL-Ops"><br>[call518/MCP-PostgreSQL-Ops](https://github.com/call518/MCP-PostgreSQL-Ops) | [Quote schema and table names passed to size functions and regclass](https://github.com/call518/MCP-PostgreSQL-Ops/pull/92) | [@call518](https://github.com/call518) | 🙏 [@call518](https://github.com/call518/MCP-PostgreSQL-Ops/pull/92#issuecomment-7541525783) <i>"Spotting those takes real PostgreSQL operations experience, and your reproductions made every one of them quick to verify."</i> |
 | <img src="https://img.shields.io/badge/agenda-database-1F6FEB?style=flat-square" alt="agenda"><br>[agenda/agenda](https://github.com/agenda/agenda) | [fix(agenda): release prefetched jobs when drain() finishes](https://github.com/agenda/agenda/pull/1819) | [@simllll](https://github.com/simllll) | 🙏 [@simllll](https://github.com/agenda/agenda/pull/1819#issuecomment-6850586896) <i>"Thanks for the fix."</i> |
 | <img src="https://img.shields.io/badge/pg__repack-database-1F6FEB?style=flat-square" alt="pg_repack"><br>[reorg/pg_repack](https://github.com/reorg/pg_repack) | [Use format() and pg_catalog-qualified catalog tables in pg_repack.sql.in](https://github.com/reorg/pg_repack/pull/493) | [@za-arthur](https://github.com/za-arthur) |  |
 | <img src="https://img.shields.io/badge/pgAdmin%204-database-1F6FEB?style=flat-square" alt="pgAdmin 4"><br>[pgadmin-org/pgadmin4](https://github.com/pgadmin-org/pgadmin4) | [docs: split Dashboard out of Tabbed Browser into its own page](https://github.com/pgadmin-org/pgadmin4/pull/10769) | [@dpage](https://github.com/dpage) |  |
@@ -231,7 +241,7 @@ Staff Database Reliability Engineer que constrói plataforma. Mantenho bancos de
 
 </details>
 
-**Em revisão** · 72 pull requests abertos em 44 projetos · [Todos os meus PRs](https://github.com/search?q=author%3Aritojoao+is%3Apr+-user%3Aritojoao&type=pullrequests)
+**Em revisão** · 73 pull requests abertos em 44 projetos · [Todos os meus PRs](https://github.com/search?q=author%3Aritojoao+is%3Apr+-user%3Aritojoao&type=pullrequests)
 
 Seleção de pull requests abertos, por área:
 
@@ -245,11 +255,16 @@ Seleção de pull requests abertos, por área:
 - [pg_partman](https://github.com/pgpartman/pg_partman/pull/886): copy exclusion constraints from the template table to child tables
 - [pgroll](https://github.com/xataio/pgroll/pull/1057): fail `migrate` when a migration is already active
 - [pg_cron](https://github.com/citusdata/pg_cron/pull/446): keep failed status when a worker job emits a warning after its error
+- [pgBouncer](https://github.com/pgbouncer/pgbouncer/pull/1734): show `unix_socket_mode` in octal in `SHOW CONFIG`
+- [pg_partman](https://github.com/pgpartman/pg_partman/pull/894): check for SIGTERM before the master BGW sleeps for its interval
+- [libpg_query](https://github.com/pganalyze/libpg_query/pull/424): deparser: fix crash on empty enum labels in `ALTER TYPE ... ADD/RENAME VALUE`
+- [pg_auto_failover](https://github.com/hapostgres/pg_auto_failover/pull/1202): fix PGconn leak in `pgsql_retry_open_connection`
 
 **MySQL**
 
 - [gh-ost](https://github.com/github/gh-ost/pull/1805): drop ghost table after successful instant DDL
 - [WAL-G](https://github.com/wal-g/wal-g/pull/2777): skip binlogs covered by the backup on MySQL replay
+- [ProxySQL](https://github.com/sysown/proxysql/pull/6781): round up `free_connections_pct` and keep at least one free connection
 
 **Drivers**
 
@@ -257,11 +272,13 @@ Seleção de pull requests abertos, por área:
 - [asyncpg](https://github.com/MagicStack/asyncpg/pull/1407): fix COPY OUT losing data when a notice arrives between CopyData messages
 - [node-postgres](https://github.com/brianc/node-postgres/pull/3860): pg-cursor: report an error that arrives after CommandComplete
 - [PyMySQL](https://github.com/PyMySQL/PyMySQL/pull/1295): add timeout argument to `Connection.ping()`
+- [aiomysql](https://github.com/aio-libs/aiomysql/pull/1102): add `binary_prefix` option to control the `_binary` prefix on bytes parameters
 
 **Operadores e Kubernetes**
 
 - [Postgres Operator](https://github.com/zalando/postgres-operator/pull/3236): sync connection pooler deployment when pod affinity changes
 - [Percona XtraDB Cluster Operator](https://github.com/percona/percona-xtradb-cluster-operator/pull/2621): honor `s3.prefix` for PITR binlog collector and restore
+- [Percona XtraDB Cluster Operator](https://github.com/percona/percona-xtradb-cluster-operator/pull/2680): keep user-defined handler in PXC and HAProxy probes
 - [mariadb-operator](https://github.com/mariadb-operator/mariadb-operator/pull/2027): set S3 multipart part size to stay within 1000 parts
 - [CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg/pull/11895): keep error messages in the JSON output of `status`
 
@@ -271,14 +288,16 @@ Seleção de pull requests abertos, por área:
 - [pgcopydb](https://github.com/dimitri/pgcopydb/pull/1082): fix `stream sentinel get --json` reporting startpos as endpos
 - [awslabs/mcp](https://github.com/awslabs/mcp/pull/5092): resolve RDS MySQL/MariaDB instance by identifier alone
 - [dynamodump](https://github.com/bchew/dynamodump/pull/373): decode nested binary values on restore
+- [Liquibase](https://github.com/liquibase/liquibase/pull/8087): PostgreSQL: keep IDENTITY generation mode (ALWAYS / BY DEFAULT) in snapshot
+- [pgcli](https://github.com/dbcli/pgcli/pull/1663): pass pg_service.conf SSL options to the connection
 
 #### PostgreSQL core
 
 - Coautor, com Yushi Ogiwara, de [xid_wraparound: Fix XID consumption accounting](https://github.com/postgres/postgres/commit/1b4abc23f), commit de Fujii Masao no master com backpatch para 19, 18 e 17.
-- Autor de onze correções de bug aguardando revisão no [commitfest PG20-4](https://commitfest.postgresql.org/63/):
+- Autor de dez correções de bug no [commitfest PG20-4](https://commitfest.postgresql.org/63/):
   - [7812](https://commitfest.postgresql.org/patch/7812/): considera peso e prefixo ao comparar operandos de tsquery (BUG #19959)
   - [7813](https://commitfest.postgresql.org/patch/7813/): rejeita arquivos de WAL summary com chunks demais por fork de relação (BUG #19865)
-  - [7814](https://commitfest.postgresql.org/patch/7814/): corrige lacuna nos WAL summaries numa troca de timeline em limite de página (BUG #19979)
+  - [7814](https://commitfest.postgresql.org/patch/7814/): corrige lacuna nos WAL summaries numa troca de timeline em limite de página (BUG #19979), pronto para o committer
   - [7815](https://commitfest.postgresql.org/patch/7815/): mantém o estado de rollback de SET CONSTRAINTS após RELEASE SAVEPOINT (BUG #19782)
   - [7816](https://commitfest.postgresql.org/patch/7816/): não anexa índice de partição cuja deferrability difere da do pai (BUG #19818)
   - [7817](https://commitfest.postgresql.org/patch/7817/): não trata chave de DISTINCT/GROUP BY como única abaixo de um SRF (BUG #19696)
@@ -286,7 +305,6 @@ Seleção de pull requests abertos, por área:
   - [7820](https://commitfest.postgresql.org/patch/7820/): corrige overflow int16 da distância de frase somada ao remover stopwords de tsquery (BUG #19678)
   - [7825](https://commitfest.postgresql.org/patch/7825/): evita que o cancelamento de query deixe ilegível uma tabela temporária ON COMMIT DELETE ROWS
   - [7829](https://commitfest.postgresql.org/patch/7829/): pg_dump: não reanexa uma partição com detach pendente
-  - [7831](https://commitfest.postgresql.org/patch/7831/): corrige falha do DROP OWNED numa default ACL de um role anterior
 - Também reviso patches no commitfest e discuto na pgsql-hackers.
 
 #### Projetos próprios
