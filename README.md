@@ -4,7 +4,7 @@
 
 PostgreSQL · MySQL/Aurora · DynamoDB · MongoDB/DocumentDB · Airflow · Backstage · Python
 
-[Português](README.pt-BR.md)
+[Português](https://github.com/ritojoao/ritojoao/blob/main/README.pt-BR.md)
 
 #### PostgreSQL core
 
