@@ -41,7 +41,7 @@ Also merged in [pgAdmin 4](https://github.com/pgadmin-org/pgadmin4/pull/10769) Â
 #### My tools
 
 - [elasticache-ops-mcp](https://github.com/ritojoao/elasticache-ops-mcp): read-only MCP server for Amazon ElastiCache
-- [mcp-mysql-ops](https://github.com/ritojoao/mcp-mysql-ops): read-only MCP server for MySQL and MariaDB operations ([PyPI](https://pypi.org/project/mysql-ops-mcp/))
+- [mysql-ops-mcp](https://github.com/ritojoao/mysql-ops-mcp): read-only MCP server for MySQL and MariaDB operations ([PyPI](https://pypi.org/project/mysql-ops-mcp/))
 - [mysql_partman](https://github.com/ritojoao/mysql_partman): partition manager for MySQL in pure SQL, modelled on pg_partman
 
 #### Writing and talks
